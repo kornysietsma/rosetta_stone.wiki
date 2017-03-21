@@ -1,0 +1,7 @@
+# Korny's idisyncratic multi-language rosetta stone
+
+There are better bigger rosetta stone sites out there - this one is focused on stuff I do a lot, and languages I use.  Mostly as I have a very limited memory, and sometimes re-visit languages after a couple of years with no memory of how their basic syntax works.
+
+Some of these are things I'd otherwise put in gists - neat hacks I want to remember.
+
+And a lot is based on the recurring problem "I know how I'd do this in clojure - how do I do it in <some lesser language>" :)
