@@ -1,0 +1,6 @@
+## stream of things to a map
+----
+// turn a stream into a group
+Map<String, Long> counting = items.stream().collect(
+                Collectors.groupingBy(Item::getName, Collectors.counting()));
+----
