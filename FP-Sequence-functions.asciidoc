@@ -1,0 +1,30 @@
+I learned these key functions from an old smalltalk-er - I don't know what they are called as a group, but they stuck in my head.
+
+They had easily remembered names - sadly they don't have these names in all languages, and Java has even reused 'collect' to mean something else, so I'll include the alternative names here:
+
+Select / Find_all / Filter:: given a sequence of things, return all matching a filter
+Reject / Remove:: given a sequence of things, return all _except_ those matching a filter
+Collect / Map:: given a sequence of things, apply a transformation to produce a new sequence of things
+Detect / Find:: given a sequence of things, return the first one that matches a criterion
+Inject / Reduce:: traverse a sequence of things, aggregating some sort of summary as you go - Java also has 'collect' as an alternative
+
+These days I tend to use the non-rhyming names, because they are more common across languages, especially as "Map/Reduce" is a very common idiom.
+
+.per-language names
+[cols=4, options="header"]
+|===
+|command
+|Ruby Enumerable
+|Clojure
+|Java8 Stream
+
+|select|select, find_all|filter|filter
+|reject|reject|remove|(filter)
+|collect|collect, map|map|map
+|detect|detect, find|`(first (filter x))`|`stream.filter().findFirst`
+|inject|inject, reduce|reduce|reduce or collect
+|===
+
+## Java 8+ reduce vs collect
+
+TODO
