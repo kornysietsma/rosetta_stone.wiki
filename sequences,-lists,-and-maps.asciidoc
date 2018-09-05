@@ -1,4 +1,4 @@
-## stream of things to a map
+## stream of things to a map in Java
 ----
 // turn a stream into a group
 Map<String, Long> counting = items.stream().collect(
