@@ -4,3 +4,20 @@
 Map<String, Long> counting = items.stream().collect(
                 Collectors.groupingBy(Item::getName, Collectors.counting()));
 ----
+
+## merge maps in Java8
+----
+  public static <K, V> Map<K, V> safeMerge(Map<K, V> m1, Map<K, V> m2) {
+    Map<K, V> result = Stream.of(m1, m2)
+            .map(Map::entrySet)
+            .flatMap(Collection::stream)
+            .collect(
+                    Collectors.toMap(
+                            Entry::getKey,
+                            Entry::getValue
+                    )
+            );
+    return result;
+  }
+----
+Note in Java 10 can use `toUnmodifiableMap`, can also pass a third parameter to `toMap` if you don't want errors on collisions
